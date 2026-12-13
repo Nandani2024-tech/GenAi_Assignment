@@ -1,0 +1,16 @@
+{
+  "name": "nandani-assignment-1-customer-support",
+  "version": "1.0.0",
+  "description": "Policy-grounded customer support reply service using Express and @google/genai",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/verifyApi.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
