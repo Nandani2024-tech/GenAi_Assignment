@@ -1,0 +1,19 @@
+{
+  "name": "nandani-assignment-4-university-helpdesk",
+  "version": "1.0.0",
+  "description": "University Helpdesk Express API powered by LangChain createAgent and custom Zod tool",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/verifyHelpdesk.js",
+    "test:live": "node tests/verifyHelpdesk.js --live"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.18",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.6.10",
+    "zod": "^4.3.6"
+  }
+}
