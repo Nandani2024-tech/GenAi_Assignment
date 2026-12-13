@@ -1,0 +1,19 @@
+{
+  "name": "nandani-assignment-3-career-research",
+  "version": "1.0.0",
+  "description": "Career research agent API powered by LangChain createAgent, ChatGoogle, and TavilySearch",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/verifyCareerAgent.js",
+    "test:live": "node tests/verifyCareerAgent.js --live"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.18",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.6.10"
+  }
+}
