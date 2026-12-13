@@ -1,0 +1,19 @@
+{
+  "name": "nandani-assignment-5-expense-assistant",
+  "version": "1.0.0",
+  "description": "Smart Expense Assistant API powered by LangChain multi-tool orchestration and Express",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/verifyExpenses.js",
+    "test:live": "node tests/verifyExpenses.js --live"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.18",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.6.10",
+    "zod": "^4.3.6"
+  }
+}
