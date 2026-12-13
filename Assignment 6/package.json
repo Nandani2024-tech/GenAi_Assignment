@@ -1,0 +1,20 @@
+{
+  "name": "nandani-assignment-6-shopping-advisor",
+  "version": "1.0.0",
+  "description": "Shopping Advisor & Market Comparison API using LangChain createAgent, custom catalog tools, and Tavily",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/verifyShopping.js",
+    "test:live": "node tests/verifyShopping.js --live"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.18",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.6.10",
+    "zod": "^4.3.6"
+  }
+}
